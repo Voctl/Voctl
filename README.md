@@ -11,7 +11,7 @@ operating systems · mathematics · foss
 
 software developer from azerbaijan. interested in operating systems, computer networks, distributed systems, programming languages, AI and low-level software. with free software you have freedoom !
 
-user of n9/KhazarOS and Emacs (flex).
+user of KhazarOS and Emacs (flex).
 
 <br>
 
