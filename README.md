@@ -1,47 +1,32 @@
 <div>
-<img src="https://media.tenor.com/WIqvnT_7Vj8AAAAj/terry-a-davis-terry-davis.gif" width="72" align="left"/>
-
-<b>Denis Gulmammadov</b><br>
-16 years old<br>
-operating systems · mathematics · foss
-
+  <img src="https://media.tenor.com/WIqvnT_7Vj8AAAAj/terry-a-davis-terry-davis.gif" width="68" align="left"/>
+  <b>Denis Gulmammadov</b><br>
+  systems programmer · Azerbaijan<br>
+  C · operating systems · AI · mathematics · FOSS
 </div>
 
 <br clear="left"/>
 
-software developer from azerbaijan. interested in operating systems, computer networks, distributed systems, programming languages, AI and low-level software. with free software you have freedoom !
-
-user of KhazarOS and Emacs (flex).
-
-<br>
-
-<div align="center">
-  <span>
-    <a href="https://discord.gg/1010501907980222494">discord</a> · 
-    <a href="https://instagram.com/vocctl">instagram</a> · 
-    <a href="https://www.linkedin.com/in/denis-g%C3%BClm%C9%99mm%C9%99dov-4a04a9333/">linkedin</a> · 
-    <a href="https://youtube.com/@DenisGülməmmədov">youtube</a> · 
-    <a href="mailto:denisgulmd@gmail.com">email</a> · 
-    <a href="https://www.netbsd.org/">netbsd</a>
-  </span>
-</div>
+Building software close to the metal.
+Currently working on <a href="https://github.com/Voctl/Khazar">KhazarOS</a> and <a href="https://github.com/Voctl/sym">Sym</a>.
+Exploring CPU-based LLM inference.
 
 <br>
 
 <div align="center">
-  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="70"/>&nbsp;
-  <img src="https://cyber.dabamos.de/88x31/emacs.gif" alt="Emacs"/>&nbsp;
-  <img src="https://cyber.dabamos.de/88x31/openbsd.gif" alt="OpenBSD"/>&nbsp;
-  <img src="https://cyber.dabamos.de/88x31/c.gif" alt="C Programming"/>
+  <a href="https://instagram.com/vocctl">instagram</a> ·
+  <a href="https://www.linkedin.com/in/denis-g%C3%BClm%C9%99mm%C9%99dov-4a04a9333/">linkedin</a> ·
+  <a href="https://youtube.com/@DenisGülməmmədov">youtube</a> ·
+  <a href="mailto:denisgulmd@proton.me">email</a> ·
+  <a href="https://discord.gg/1010501907980222494">discord</a>
 </div>
 
-<br>
+<div align="center">
+  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="55"/>
+  <img src="https://cyber.dabamos.de/88x31/emacs.gif"/>
+  <img src="https://cyber.dabamos.de/88x31/openbsd.gif"/>
+  <img src="https://cyber.dabamos.de/88x31/c.gif"/>
+</div>
 
 ```c
-/* No, Richard, it's 'Linux', not 'GNU/Linux' now.
-   Your bloated utilities have been replaced by BSD userland.
-   GNU is the true way once, but now, its just...yk
-
-   Write code, not powerpoint presentations.
-   Less complexity. Less dependencies. Do one thing and do it well. */
-```
+/* Less abstraction. More understanding. */
