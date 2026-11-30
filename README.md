@@ -16,7 +16,7 @@ Exploring CPU-based LLM inference.
 <div align="center">
   <a href="https://instagram.com/vocctl">instagram</a> ·
   <a href="https://www.linkedin.com/in/denis-g%C3%BClm%C9%99mm%C9%99dov-4a04a9333/">linkedin</a> ·
-  <a href="https://youtube.com/@Voctl">youtube</a> ·
+  <a href="https://youtube.com/@Voctll">youtube</a> ·
   <a href="mailto:denisgulmd@proton.me">email</a> ·
   <a href="https://discord.gg/1010501907980222494">discord</a>
 </div>
