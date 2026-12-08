@@ -1,32 +1,15 @@
-<div>
-  <img src="https://media.tenor.com/WIqvnT_7Vj8AAAAj/terry-a-davis-terry-davis.gif" width="68" align="left"/>
-  <b>Denis Gulmammadov</b><br>
-  systems programmer · Azerbaijan<br>
-  C · operating systems · AI · mathematics · FOSS
-</div>
 
-<br clear="left"/>
+I'm Denis Gulmammadov, a software developer from Azerbaijan interested in systems programming, operating systems, and low-level software. I primarily work with C and enjoy exploring how computers work beneath the abstractions.
 
-Building software close to the metal.
-Currently working on <a href="https://github.com/Voctl/Khazar">KhazarOS</a> and <a href="https://github.com/Voctl/sym">Sym</a>.
-Exploring CPU-based LLM inference.
+My interests include operating system design, computer architecture, programming languages, mathematics, and free and open-source software. I prefer simple designs, understandable implementations, and tools that do one thing well.
 
-<br>
+I spend most of my time experimenting with ideas and building things from scratch. Currently, I'm working on [Khazar](https://github.com/Voctl/Khazar), a hobby operating system, and [Sym](https://github.com/Voctl/sym), a lightweight language for symbolic and numerical mathematics.
 
-<div align="center">
-  <a href="https://instagram.com/vocctl">instagram</a> ·
-  <a href="https://www.linkedin.com/in/denis-g%C3%BClm%C9%99mm%C9%99dov-4a04a9333/">linkedin</a> ·
-  <a href="https://youtube.com/@Voctll">youtube</a> ·
-  <a href="mailto:denisgulmd@proton.me">email</a> ·
-  <a href="https://discord.gg/DJQNWs6BhZ">discord</a>
-</div>
+I'm also interested in AI systems, particularly CPU-based LLM inference, performance optimization, and the interaction between software and hardware. I believe understanding how something works is just as important as making it work.
 
-<div align="center">
-  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="55"/>
-  <img src="https://cyber.dabamos.de/88x31/emacs.gif"/>
-  <img src="https://cyber.dabamos.de/88x31/openbsd.gif"/>
-  <img src="https://cyber.dabamos.de/88x31/c.gif"/>
-</div>
+<p align="center">
+  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="25" alt="NetBSD">
+  <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="25" alt="GNU Emacs">
+</p>
 
-```c
-/* Less abstraction. More understanding. */
+<p align="center"><code>/* Less abstraction. More understanding. */</code></p>
