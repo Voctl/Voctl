@@ -8,8 +8,8 @@ I spend most of my time experimenting with ideas and building things from scratc
 I'm also interested in AI systems, particularly CPU-based LLM inference, performance optimization, and the interaction between software and hardware. I believe understanding how something works is just as important as making it work.
 
 <p align="center">
-  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="25" alt="NetBSD">
-  <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="30" alt="GNU Emacs">
+  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="30" alt="NetBSD">
+  <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="25" alt="GNU Emacs">
 </p>
 
 <p align="center"><code>/* Less abstraction. More understanding. */</code></p>
