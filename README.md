@@ -9,7 +9,7 @@ I'm also interested in AI systems, particularly CPU-based LLM inference, perform
 
 <p align="center">
   <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="25" alt="NetBSD">
-  <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="25" alt="GNU Emacs">
+  <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="30" alt="GNU Emacs">
 </p>
 
 <p align="center"><code>/* Less abstraction. More understanding. */</code></p>
