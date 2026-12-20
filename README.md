@@ -1,4 +1,3 @@
-
 I'm Denis Gulmammadov, a software developer from Azerbaijan interested in systems programming, operating systems, and low-level software. I primarily work with C and enjoy exploring how computers work beneath the abstractions.
 
 My interests include operating system design, computer architecture, programming languages, mathematics, and free and open-source software. I prefer simple designs, understandable implementations, and tools that do one thing well.
@@ -10,6 +9,9 @@ I'm also interested in AI systems, particularly CPU-based LLM inference, perform
 <p align="center">
   <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="30" alt="NetBSD">
   <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="25" alt="GNU Emacs">
+  <a href="https://9front.org/"><img src="https://9p.io/plan9/img/power36.gif" height="30" alt="9front"></a>
+  <a href="https://riscv.org/"><img src="https://img.shields.io/badge/Powered%20by-RISC--V-003262?style=flat-square&logo=riscv&logoColor=FDB515" height="30" alt="Powered by RISC-V"></a>
+  <a href="https://www.opengroup.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/UNIX_logo.svg" height="30" alt="UNIX"></a>
 </p>
 
 <p align="center"><code>/* Less abstraction. More understanding. */</code></p>
