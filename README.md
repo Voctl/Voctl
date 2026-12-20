@@ -10,7 +10,7 @@ I'm also interested in AI systems, particularly CPU-based LLM inference, perform
   <a href="https://www.opengroup.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/UNIX_logo.svg" height="31" alt="UNIX" align="middle"></a>&nbsp;&nbsp;
   <a href="https://9front.org/"><img src="https://9p.io/plan9/img/power36.gif" height="31" alt="9front" align="middle"></a>&nbsp;&nbsp;
   <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="31" alt="GNU Emacs" align="middle">&nbsp;&nbsp;
-  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="31" alt="NetBSD" align="middle">
+  <img src="https://media.tenor.com/Ob7X79zPZjoAAAAi/netbsd.gif" height="36" alt="NetBSD" align="middle">
 </p>
 
 <p align="center"><code>/* Less abstraction. More understanding. */</code></p>
