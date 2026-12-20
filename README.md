@@ -11,7 +11,10 @@ I'm also interested in AI systems, particularly CPU-based LLM inference, perform
   <a href="https://9front.org/"><img src="https://9p.io/plan9/img/power36.gif" height="31" alt="9front" align="middle"></a>&nbsp;&nbsp;
   <img src="https://cyber.dabamos.de/88x31/emacs.gif" height="31" alt="GNU Emacs" align="middle">&nbsp;&nbsp;
   <a href="https://www.haiku-os.org/"><img src="https://voctl.codeberg.page/badges/haiku-beos.gif" height="31" alt="Haiku / BeOS" align="middle"></a>&nbsp;&nbsp;
-  <a href="https://www.netbsd.org/"><img src="https://voctl.codeberg.page/badges/netbsd.gif" height="31" alt="NetBSD" align="middle"></a>
+  <a href="https://www.openbsd.org/"><img src="https://voctl.codeberg.page/badges/openbsd.gif" height="31" alt="OpenBSD" align="middle"></a>&nbsp;&nbsp;
+  <a href="https://www.freebsd.org/"><img src="https://voctl.codeberg.page/badges/freebsd.gif" height="31" alt="FreeBSD" align="middle"></a>&nbsp;&nbsp;
+  <a href="https://www.netbsd.org/"><img src="https://voctl.codeberg.page/badges/netbsd.gif" height="31" alt="NetBSD" align="middle"></a>&nbsp;&nbsp;
+  <a href="https://anybrowser.org/campaign/"><img src="https://voctl.codeberg.page/badges/anybrowser.gif" height="31" alt="Any Browser" align="middle"></a>
 </p>
 
 <p align="center"><code>/* Less abstraction. More understanding. */</code></p>
